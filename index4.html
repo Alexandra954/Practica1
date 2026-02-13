@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi tercer pagina wenb responsive</title>
+</head>
+<body>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+        }
+
+        header, nav, main, footer {
+            padding: 15px;
+        }
+        
+        header {
+            background-color: rgb(43, 43, 241);
+            color: azure;
+        }
+
+        nav {
+            background: white;
+        }
+        
+        footer {
+            background: rgb(63, 118, 163);
+            color: rgb(0, 0, 0);
+            text-align: center;
+        }
+        /*centramos el contenido y lo hacemos "responsive" con max - width */
+        .wrap {
+            max-width: 900px;
+            margin: auto;
+          
+        }
+        main div {
+            display: flex;
+        }
+
+        /*Navegación simple que se ajusta sola */
+        nav a{
+            display: inline-block;
+            margin: 5px 10px 5px 0;
+            padding: 8px 10px;
+            background: wheat;
+            border: 1px solid #ddd;
+            text-decoration: none;
+            color: #111;
+        }
+
+        /* Cajas en vertical (siempre se ve bien en móvil) */
+        .caja {
+            background: #ddd;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        </style>
+    <header>
+        <div class="wrap">
+        <h1>Mi web responsive (Super basica)<h1>
+        <p>Esto funciona bien en movil sin casi usar media queries</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="wrap">
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Galería</a>
+        <a href="#">Contacto</a>
+    
+    </div>
+    </nav>
+
+    <main>
+        <div class="wrap">
+            <section class="caja">
+            <h2>Sección A</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur amet eius porro sed fugit pariatur. Maiores veniam optio cumque adipisci id placeat, numquam, alias hic dicta fugit dignissimos minima nostrum.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quam alias dolorum vitae enim qui aliquam voluptatum error amet! Praesentium soluta error ipsam impedit illo, aliquid ut commodi quo porro possimus?</p>
+            <img src="https://3.bp.blogspot.com/-2U5eVzLMFbQ/UfMrShjhXDI/AAAAAAAB2xQ/73DpAzq6H68/s1600/playa-y-arena-al-atardecer.jpg" width="500px">
+             </section>
+
+        <section class="caja">
+            <h2>Sección B</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deleniti consectetur recusandae sint et itaque, quia explicabo eius, earum aperiam, in suscipit temporibus mollitia incidunt ullam saepe quo? At, molestias doloribus.</p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Facilis quaerat deleniti illum fugit qui sit reprehenderit rerum, voluptates ex eum ratione vero at, repudiandae odit omnis. Praesentium nisi animi illo.</p>
+            <img src="https://i0.wp.com/rescuesiamese.com/wp-content/uploads/2020/06/DSC4750.jpg?resize=1024%2C684&ssl=1" width="500px">
+        </section>
+
+             
+        </div>
+    </main>
+    <footer>
+                <div class="wrap">
+                <p>2026 - Ejemplo basico responsive</p>
+                </div>
+             </footer>
+</body>
+</html>

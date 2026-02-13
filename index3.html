@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5;
+        }
+        header, nav, main, footer {
+            padding: 15px;
+        }
+        header{
+            background-color: #333;
+            color: white;
+        }
+        nav{
+            background-color: #eee;
+            text-align: center;
+        }
+        footer{
+            background-color: #333;
+            color: white;
+            text-align: center;
+        }
+
+        /*Contenedor principal*/
+        .grid {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+        }
+        .caja{
+            background-color: #f6f6f6;
+            padding: 15px;
+            flex: 1;
+            box-shadow: 10px 5px 5px rgb(88, 87, 87);
+        }
+        .caja img{
+            max-width: 30%;
+            height: auto;
+            display: block;
+            border-radius: 10%;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 15px;
+        }
+        .caja{
+            background-color: #f7fafc;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+        @media (max-width:700px) {
+            .grid{
+                grid-template-columns: 1fr;
+            }
+        }
+        nav a{
+            margin-right: 10px;
+            text-decoration: none;
+            color: #1a202c;
+        }
+    </style>
+
+    <header>
+    <h1>Mi web responsive Isaías Pérez</h1>
+    <p>Ejemplo simpre para entender responsive.</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contactos</a>
+    </nav>
+
+    <main>
+        <div class="grid">
+            <section class="caja">
+                <h2>Sección 1</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam modi praesentium ipsum vitae aspernatur id quam beatae? Molestias voluptas deserunt aliquam vero quibusdam illo dolore corporis nam, voluptate asperiores amet.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia pariatur voluptatum corporis excepturi deserunt quibusdam natus sed, temporibus porro harum omnis voluptatibus, consectetur sit consequuntur voluptas provident aliquam quaerat aut!</p>
+            </section>
+
+            <section class="caja">
+                <h2>Sección 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat totam quidem, soluta voluptates quos odit laboriosam ipsa possimus nulla tempore saepe iusto? In nisi ratione dolorum sint suscipit saepe vero.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam iusto aut dolorem facere nulla quam maxime modi. Reprehenderit id facilis atque ipsam cumque animi. Aut aperiam quibusdam eligendi natus ipsa.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>2026 - Ejemplo sencillo</p>
+    </footer>
+</body>
+</html>
+</body>
+</html>
